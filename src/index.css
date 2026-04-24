@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-on-background font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-extrabold uppercase tracking-tight text-on-surface;
+  }
+}
+
+@layer utilities {
+  .industrial-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDlx155F5cDM9BF-CnUCfW5jNERGinWrSj8FpI-3SIfv--CC_8F_h6L4Q2Bw4R1Z6TF0DD7fsLq3HixUnrJp1TDhSfjMRjpNWC0KmcoapiulUPLBnUSL6jNWg-p171Xvc1fPurc0m7LGdgIyMrV8FKrNTCGbmuYhfvHggO90aNQ7yBQEZxuQ-0pslxF9ItZOjxPDBAvSYwuminh1sp3yTaZFNDBD1nFlSXsHLnXNzzNUOd4YsemfjvIRMil9yTd_iEGLhaimD7Ybkxx);
+    background-blend-mode: overlay;
+  }
+  .concrete-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCM3tSgSf_pQD_vi0FCu0NvU426gvOjuBIuxB3gY8FpK7L00DxW-kuNQ1zDZKOhCZpLscAOMN-IwiDuU55KJZY4XGNq2Hu79_jFSRVC_YIkPEZKLOYzai_qP6kpxqo6rlo6o_P0LJs9_AALBLAsgOCxkutliLhS5TiLW4qki-sJ5AMvQtZQc_w8mMhZMI1Y29WJDU-oDtP7OtCakNxOn4y8MljhcFCmsTCeCoc5BwGYgRAGjoPdUAH3wTPK1KUabU8D7VOgz9DMHZFf);
+    background-blend-mode: multiply;
+  }
+  .technical-grid {
+    background-image: radial-gradient(circle at 1px 1px, #333 1px, transparent 0);
+    background-size: 20px 20px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-safety-orange text-white px-6 py-3 font-semibold uppercase tracking-wider 
+           border-b-4 border-orange-800 shadow-hard-black active:translate-y-1 
+           active:shadow-none active:border-b-0 transition-all;
+  }
+  
+  .btn-secondary {
+    @apply bg-slate-blue text-white px-6 py-3 font-semibold uppercase tracking-wider 
+           border-b-4 border-blue-900 shadow-hard-black active:translate-y-1 
+           active:shadow-none active:border-b-0 transition-all;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent text-on-surface border-2 border-construction-gray px-6 py-3 
+           font-semibold uppercase tracking-wider hover:bg-surface-container transition-all;
+  }
+
+  .card-industrial {
+    @apply bg-surface-container-low border-2 border-construction-gray rounded-none 
+           p-6 shadow-hard-gray transition-colors hover:border-safety-orange;
+  }
+
+  .hard-shadow-hover {
+    @apply shadow-none hover:shadow-hard-blue transition-all duration-300;
+  }
+  
+  .input-industrial {
+    @apply w-full bg-surface-container-high border-2 border-construction-gray p-3 
+           focus:border-primary focus:ring-0 outline-none transition-all text-on-surface;
+  }
+
+  .label-caps {
+    @apply block text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-2;
+  }
+}
+
